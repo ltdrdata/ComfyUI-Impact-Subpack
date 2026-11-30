@@ -153,6 +153,7 @@ try:
     from ultralytics.utils import IterableSimpleNamespace
     from ultralytics.utils.tal import TaskAlignedAssigner
     import ultralytics.nn.modules as modules
+    import ultralytics.nn.tasks as yolo_tasks
     import ultralytics.nn.modules.block as block_modules
     import torch.nn.modules as torch_modules
     import ultralytics.utils.loss as loss_modules
@@ -165,8 +166,9 @@ try:
         logging.error("[Impact Subpack] installed 'numpy' is outdated. Please update 'numpy>=1.26.4'")
         raise Exception("[Impact Subpack] installed 'numpy' is outdated. Please update 'numpy>=1.26.4'")
 
-
-    torch_whitelist = []
+    if not hasattr(yolo_tasks, "SAFE_LOAD"):
+        logging.error("[Impact Subpack] installed 'ultralytics' is outdated. Please update 'ultralytics>=8.4.218'")
+        raise Exception("[Impact Subpack] installed 'ultralytics' is outdated. Please update 'ultralytics>=8.4.218'")
 
 except Exception as e:
     logging.error(e)
@@ -317,9 +319,26 @@ def load_yolo(model_path: str):
     # ultralytics sets CUBLAS_WORKSPACE_CONFIG when it makes a model. PyTorch reads the variable on every cuBLAS call,
     # so after the first call a new value gives cuBLAS a size that the workspace it already has does not have.
     workspace_config = os.environ.get("CUBLAS_WORKSPACE_CONFIG")
+    # ultralytics loads a model with weights_only=False unless its SAFE_LOAD is set. It is set for this load only, so that
+    # other node packs that use ultralytics keep the loading they have.
+    safe_load = yolo_tasks.SAFE_LOAD
+    yolo_tasks.SAFE_LOAD = True
     try:
-        return YOLO(model_path)
+        try:
+            return YOLO(model_path)
+        except TypeError as e:
+            # ultralytics reports a refused weights_only load as a TypeError that tells the user to take an official model.
+            if not isinstance(e.__cause__, pickle.UnpicklingError):
+                raise
+            name = os.path.basename(model_path)
+            if name not in load_whitelist(WHITELIST_FILE_PATH):
+                raise RuntimeError(f"[Impact Subpack] '{name}' was not loaded: it holds more than the model classes that a weights_only load accepts. "
+                                   f"If you trust the file, add '{name}' to {WHITELIST_FILE_PATH} and run again.") from e
+            logging.warning(f"[Impact Subpack] '{name}' is in the whitelist: loading it with weights_only=False.")
+            yolo_tasks.SAFE_LOAD = False
+            return YOLO(model_path)
     finally:
+        yolo_tasks.SAFE_LOAD = safe_load
         if workspace_config is None:
             os.environ.pop("CUBLAS_WORKSPACE_CONFIG", None)
         else:

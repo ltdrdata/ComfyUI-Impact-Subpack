@@ -3,7 +3,7 @@ name = "comfyui-impact-subpack"
 description = "This node pack provides nodes that complement the Impact Pack, such as the UltralyticsDetectorProvider."
 version = "1.3.6"
 license = { file = "LICENSE.txt" }
-dependencies = ["matplotlib", "ultralytics"]
+dependencies = ["matplotlib", "ultralytics>=8.4.218"]
 
 [project.urls]
 Repository = "https://github.com/ltdrdata/ComfyUI-Impact-Subpack"
