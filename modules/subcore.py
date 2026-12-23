@@ -327,7 +327,7 @@ def load_yolo(model_path: str):
 
 
 def predict(model, image, confidence, device):
-    # On the CPU ultralytics sets torch to 8 threads at most when it predicts, and the thread that runs the nodes keeps that.
+    # When ultralytics picks the CPU itself, it sets torch to 8 threads at most when it predicts, and the thread that runs the nodes keeps that.
     threads = torch.get_num_threads()
     try:
         return model(image, conf=confidence, device=device)
@@ -339,7 +339,7 @@ def inference_bbox(
     model,
     image: Image.Image,
     confidence: float = 0.3,
-    device: str = "",
+    device: str | torch.device = "",
 ):
     pred = predict(model, image, confidence, device)
 
@@ -378,7 +378,7 @@ def inference_segm(
     model,
     image: Image.Image,
     confidence: float = 0.3,
-    device: str = "",
+    device: str | torch.device = "",
 ):
     pred = predict(model, image, confidence, device)
 
@@ -430,12 +430,13 @@ def inference_segm(
 class UltraBBoxDetector:
     bbox_model = None
 
-    def __init__(self, bbox_model):
+    def __init__(self, bbox_model, device=""):
         self.bbox_model = bbox_model
+        self.device = device
 
     def detect(self, image, threshold, dilation, crop_factor, drop_size=1, detailer_hook=None):
         drop_size = max(drop_size, 1)
-        detected_results = inference_bbox(self.bbox_model, utils.tensor2pil(image), threshold)
+        detected_results = inference_bbox(self.bbox_model, utils.tensor2pil(image), threshold, self.device)
         segmasks = create_segmasks(detected_results)
 
         if dilation > 0:
@@ -475,7 +476,7 @@ class UltraBBoxDetector:
         return segs
 
     def detect_combined(self, image, threshold, dilation):
-        detected_results = inference_bbox(self.bbox_model, utils.tensor2pil(image), threshold)
+        detected_results = inference_bbox(self.bbox_model, utils.tensor2pil(image), threshold, self.device)
         segmasks = create_segmasks(detected_results)
         if dilation > 0:
             segmasks = utils.dilate_masks(segmasks, dilation)
@@ -489,12 +490,13 @@ class UltraBBoxDetector:
 class UltraSegmDetector:
     bbox_model = None
 
-    def __init__(self, bbox_model):
+    def __init__(self, bbox_model, device=""):
         self.bbox_model = bbox_model
+        self.device = device
 
     def detect(self, image, threshold, dilation, crop_factor, drop_size=1, detailer_hook=None):
         drop_size = max(drop_size, 1)
-        detected_results = inference_segm(self.bbox_model, utils.tensor2pil(image), threshold)
+        detected_results = inference_segm(self.bbox_model, utils.tensor2pil(image), threshold, self.device)
         segmasks = create_segmasks(detected_results)
 
         if dilation > 0:
@@ -534,7 +536,7 @@ class UltraSegmDetector:
         return segs
 
     def detect_combined(self, image, threshold, dilation):
-        detected_results = inference_segm(self.bbox_model, utils.tensor2pil(image), threshold)
+        detected_results = inference_segm(self.bbox_model, utils.tensor2pil(image), threshold, self.device)
         segmasks = create_segmasks(detected_results)
         if dilation > 0:
             segmasks = utils.dilate_masks(segmasks, dilation)

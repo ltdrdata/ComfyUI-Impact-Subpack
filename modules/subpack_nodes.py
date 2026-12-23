@@ -1,4 +1,5 @@
 import os
+import torch
 import folder_paths
 from . import subcore
 from . import utils
@@ -22,13 +23,19 @@ class UltralyticsDetectorProvider:
     def INPUT_TYPES(s):
         bboxs = ["bbox/"+x for x in folder_paths.get_filename_list("ultralytics_bbox")]
         segms = ["segm/"+x for x in folder_paths.get_filename_list("ultralytics_segm")]
-        return {"required": {"model_name": (bboxs + segms, )}}
+        return {
+            "required": {"model_name": (bboxs + segms, )},
+            "optional": {
+                "device_mode": (["AUTO", "CPU"], {"tooltip": "AUTO: Detects on the first CUDA or ROCm GPU that PyTorch sees, and on the CPU when there is none.\n"
+                                                             "CPU: Always detects on the CPU."}),
+            }
+        }
     RETURN_TYPES = ("BBOX_DETECTOR", "SEGM_DETECTOR")
     FUNCTION = "doit"
 
     CATEGORY = "ImpactPack"
 
-    def doit(self, model_name):
+    def doit(self, model_name, device_mode="AUTO"):
         model_path = folder_paths.get_full_path("ultralytics", model_name)
 
         if model_path is None:
@@ -54,10 +61,13 @@ class UltralyticsDetectorProvider:
 
         model = subcore.load_yolo(model_path)
 
+        # The string "cpu" makes ultralytics empty CUDA_VISIBLE_DEVICES for the whole process. It takes a torch.device as it is.
+        device = torch.device("cpu") if device_mode == "CPU" else ""
+
         if model_name.startswith("bbox"):
-            return subcore.UltraBBoxDetector(model), subcore.NO_SEGM_DETECTOR()
+            return subcore.UltraBBoxDetector(model, device), subcore.NO_SEGM_DETECTOR()
         else:
-            return subcore.UltraBBoxDetector(model), subcore.UltraSegmDetector(model)
+            return subcore.UltraBBoxDetector(model, device), subcore.UltraSegmDetector(model, device)
 
 
 NODE_CLASS_MAPPINGS = {
