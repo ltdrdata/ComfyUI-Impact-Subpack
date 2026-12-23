@@ -5,6 +5,7 @@ This node pack provides nodes that complement the [ComfyUI Impact Pack](https://
 ## Nodes
 * `UltralyticsDetectorProvider` - Loads the Ultralystics model to provide SEGM_DETECTOR, BBOX_DETECTOR.
 - Unlike `MMDetDetectorProvider`, for segm models, `BBOX_DETECTOR` is also provided.
+- `device_mode`: `AUTO` detects on the first CUDA or ROCm GPU that PyTorch sees, and on the CPU when there is none. `CPU` always detects on the CPU. With a segm model the edges of the masks can differ slightly between the CPU and a GPU.
 - The various models available in UltralyticsDetectorProvider can be downloaded through **ComfyUI-Manager**.
 
 
