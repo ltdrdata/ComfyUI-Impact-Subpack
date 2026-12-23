@@ -1,0 +1,1878 @@
+[
+ {
+  "run": "control",
+  "when": "first",
+  "http": 200,
+  "prompt_id": "0a613ed5-d547-44e7-a7aa-842ed6570070",
+  "status": "success",
+  "picture": "base-control-first.png"
+ },
+ {
+  "run": "detection",
+  "model": "bbox/face_yolov8m.pt",
+  "device_mode": "CPU",
+  "output": "BBOX_DETECTOR",
+  "http": 200,
+  "prompt_id": "2319f4bc-d1a3-4ef6-bd8a-cf925ec85987",
+  "status": "success",
+  "detections": [
+   "picture on cuda:0, model weights on cuda:0",
+   "picture on cuda:0, model weights on cuda:0"
+  ],
+  "gpu_visible": true,
+  "CUDA_VISIBLE_DEVICES": null,
+  "torch_threads": 12,
+  "torch_gpu_memory_MiB": 107.77,
+  "found": 7,
+  "segs": [
+   {
+    "label": "face",
+    "bbox": [
+     830.19189453125,
+     111.688720703125,
+     885.089111328125,
+     184.8130645751953
+    ],
+    "confidence": 0.8587957620620728,
+    "crop_region": [
+     775,
+     38,
+     939,
+     257
+    ],
+    "mask_area": 5395.0,
+    "mask_sha256": "d55f90956fc435fc82e067c0f966e550981292dc7ecaf4a4b6f9e69264c7f749"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     313.3326110839844,
+     137.42552185058594,
+     365.53656005859375,
+     206.70721435546875
+    ],
+    "confidence": 0.8533974885940552,
+    "crop_region": [
+     261,
+     68,
+     417,
+     275
+    ],
+    "mask_area": 4898.0,
+    "mask_sha256": "5301e5006f178066ea6f59868fbde645b599b6594d72cf559f0566209ffefa3a"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     184.86753845214844,
+     101.11900329589844,
+     239.32992553710938,
+     176.6835174560547
+    ],
+    "confidence": 0.8521183729171753,
+    "crop_region": [
+     130,
+     25,
+     293,
+     251
+    ],
+    "mask_area": 5525.0,
+    "mask_sha256": "8e4089e2e5a1a8a3bd0fa9233ddf52141e5a4c67c4e9769bab01696dbf30df7c"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     974.1090087890625,
+     109.94454956054688,
+     1030.5374755859375,
+     184.37010192871094
+    ],
+    "confidence": 0.8504208326339722,
+    "crop_region": [
+     917,
+     35,
+     1086,
+     258
+    ],
+    "mask_area": 5610.0,
+    "mask_sha256": "874099aea07ee24063d0926b4c8bd29442c70acf980b294d0f8b98ad6dd7013d"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     573.767822265625,
+     128.3995361328125,
+     622.9066772460938,
+     194.13711547851562
+    ],
+    "confidence": 0.8480004668235779,
+    "crop_region": [
+     524,
+     62,
+     671,
+     259
+    ],
+    "mask_area": 4484.0,
+    "mask_sha256": "e536c40a158d100c702d3d2311c5be803069d5fa04f569f44ed2a03d03aeb06a"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     434.86407470703125,
+     117.8694076538086,
+     485.084716796875,
+     185.84124755859375
+    ],
+    "confidence": 0.8478155136108398,
+    "crop_region": [
+     384,
+     49,
+     534,
+     252
+    ],
+    "mask_area": 4758.0,
+    "mask_sha256": "cb3ffa5c9ebb79c2f935689d586bc9538e597a6accc7c4f681f5983f37f2151a"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     713.6607055664062,
+     149.267822265625,
+     761.635009765625,
+     215.28482055664062
+    ],
+    "confidence": 0.836389422416687,
+    "crop_region": [
+     665,
+     83,
+     808,
+     281
+    ],
+    "mask_area": 4408.0,
+    "mask_sha256": "e11098c3e66daf566815aacc404071c8c03b60fbb83197db89b725dcaaa401ce"
+   }
+  ]
+ },
+ {
+  "run": "detection",
+  "model": "segm/person_yolov8m-seg.pt",
+  "device_mode": "CPU",
+  "output": "BBOX_DETECTOR",
+  "http": 200,
+  "prompt_id": "e6289dee-fd83-432a-9db6-06ba7b4f0520",
+  "status": "success",
+  "detections": [
+   "picture on cuda:0, model weights on cuda:0",
+   "picture on cuda:0, model weights on cuda:0"
+  ],
+  "gpu_visible": true,
+  "CUDA_VISIBLE_DEVICES": null,
+  "torch_threads": 12,
+  "torch_gpu_memory_MiB": 114.95,
+  "found": 7,
+  "segs": [
+   {
+    "label": "person",
+    "bbox": [
+     938.0499877929688,
+     78.995361328125,
+     1126.2032470703125,
+     757.5734252929688
+    ],
+    "confidence": 0.9026458859443665,
+    "crop_region": [
+     651,
+     0,
+     1216,
+     832
+    ],
+    "mask_area": 136422.0,
+    "mask_sha256": "af7dd6cd1c8153f48252c97fd474f0bc4cf1b88ed9946173c2fa856a7d96ea97"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     71.33836364746094,
+     73.07421112060547,
+     255.0240020751953,
+     775.6760864257812
+    ],
+    "confidence": 0.8980560898780823,
+    "crop_region": [
+     0,
+     0,
+     551,
+     832
+    ],
+    "mask_area": 138128.0,
+    "mask_sha256": "9fe8bd7fa882dbf05ff587a72f6b18a2cf2408b44dd6131ca152fa4b9f3a27c1"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     650.64501953125,
+     126.87787628173828,
+     827.777587890625,
+     754.5938720703125
+    ],
+    "confidence": 0.894961953163147,
+    "crop_region": [
+     473,
+     0,
+     1004,
+     832
+    ],
+    "mask_area": 119306.0,
+    "mask_sha256": "05df0bd8d129c81189b72c7e49b4765a849f7cbf8f9a6e2bcf081621d7e14434"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     500.79681396484375,
+     110.40525817871094,
+     670.2031860351562,
+     760.0595703125
+    ],
+    "confidence": 0.8855379223823547,
+    "crop_region": [
+     331,
+     0,
+     839,
+     832
+    ],
+    "mask_area": 118800.0,
+    "mask_sha256": "3a4a033342d42611b49756beaf9ca3224c691f4d3018d6765b66925cf99e729d"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     775.8796997070312,
+     81.92584228515625,
+     945.6801147460938,
+     746.7413940429688
+    ],
+    "confidence": 0.8754090666770935,
+    "crop_region": [
+     606,
+     0,
+     1115,
+     832
+    ],
+    "mask_area": 121500.0,
+    "mask_sha256": "0bb0f8fca3fed97285a2a8422752e1cbbc8e217f7740030e0891df6867b1ef69"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     233.05685424804688,
+     119.5181655883789,
+     397.46343994140625,
+     757.936279296875
+    ],
+    "confidence": 0.8576105833053589,
+    "crop_region": [
+     68,
+     0,
+     561,
+     832
+    ],
+    "mask_area": 112752.0,
+    "mask_sha256": "b58020eda68c853151f52dc0e6d09dbb44dd41ade2d80d5ee88a30144a979587"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     374.7469177246094,
+     97.76522827148438,
+     518.4774780273438,
+     754.262451171875
+    ],
+    "confidence": 0.8438661098480225,
+    "crop_region": [
+     231,
+     0,
+     662,
+     832
+    ],
+    "mask_area": 102718.0,
+    "mask_sha256": "3ba03de993e164e8ebceac94f20111ce9ed4d97b434e6e20380cce10e24bad07"
+   }
+  ]
+ },
+ {
+  "run": "detection",
+  "model": "segm/person_yolov8m-seg.pt",
+  "device_mode": "CPU",
+  "output": "SEGM_DETECTOR",
+  "http": 200,
+  "prompt_id": "e6289dee-fd83-432a-9db6-06ba7b4f0520",
+  "status": "success",
+  "detections": [
+   "picture on cuda:0, model weights on cuda:0"
+  ],
+  "gpu_visible": true,
+  "CUDA_VISIBLE_DEVICES": null,
+  "torch_threads": 12,
+  "torch_gpu_memory_MiB": 114.95,
+  "found": 7,
+  "segs": [
+   {
+    "label": "person",
+    "bbox": [
+     938.0499877929688,
+     78.995361328125,
+     1126.2032470703125,
+     757.5734252929688
+    ],
+    "confidence": 0.9026458859443665,
+    "crop_region": [
+     651,
+     0,
+     1216,
+     832
+    ],
+    "mask_area": 96176.0,
+    "mask_sha256": "3e72bd65cd989d56916850d2a2bd872e9593c88ff660efe16ffe24b6c70ec432"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     71.33836364746094,
+     73.07421112060547,
+     255.0240020751953,
+     775.6760864257812
+    ],
+    "confidence": 0.8980560898780823,
+    "crop_region": [
+     0,
+     0,
+     551,
+     832
+    ],
+    "mask_area": 88194.0,
+    "mask_sha256": "009f6f75b4bcfa37f497ff85af35533a9ca2bd0162c2082043595a361f7d2dd7"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     650.64501953125,
+     126.87787628173828,
+     827.777587890625,
+     754.5938720703125
+    ],
+    "confidence": 0.894961953163147,
+    "crop_region": [
+     473,
+     0,
+     1004,
+     832
+    ],
+    "mask_area": 81085.0,
+    "mask_sha256": "481c4d1324c8e357836c5e2ffcc3f21d4825f7a343cc4071158635093d93e030"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     500.79681396484375,
+     110.40525817871094,
+     670.2031860351562,
+     760.0595703125
+    ],
+    "confidence": 0.8855379223823547,
+    "crop_region": [
+     331,
+     0,
+     839,
+     832
+    ],
+    "mask_area": 87832.0,
+    "mask_sha256": "fdfab0bbcc2095e9b086cff5da626ada6e12e4e04f3f3f103b7443418ea39d53"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     775.8796997070312,
+     81.92584228515625,
+     945.6801147460938,
+     746.7413940429688
+    ],
+    "confidence": 0.8754090666770935,
+    "crop_region": [
+     606,
+     0,
+     1115,
+     832
+    ],
+    "mask_area": 86013.0,
+    "mask_sha256": "51b72f96bfaa6b45d478bc5e7396cf6b5675f39cb382e8e49afccaac0188c8a9"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     233.05685424804688,
+     119.5181655883789,
+     397.46343994140625,
+     757.936279296875
+    ],
+    "confidence": 0.8576105833053589,
+    "crop_region": [
+     68,
+     0,
+     561,
+     832
+    ],
+    "mask_area": 80001.0,
+    "mask_sha256": "749105ad6bfe822e08332cedad6a86ea5c3af4ffd7f771489db139b901de087e"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     374.7469177246094,
+     97.76522827148438,
+     518.4774780273438,
+     754.262451171875
+    ],
+    "confidence": 0.8438661098480225,
+    "crop_region": [
+     231,
+     0,
+     662,
+     832
+    ],
+    "mask_area": 77536.0,
+    "mask_sha256": "882c1ac6de9c1a3ef996210a8e30f2591e5159ab973098ea4c7021104c20d81d"
+   }
+  ]
+ },
+ {
+  "run": "detection",
+  "model": "bbox/face_yolov8m.pt",
+  "device_mode": null,
+  "output": "BBOX_DETECTOR",
+  "http": 200,
+  "prompt_id": "8f56a54f-6687-4069-bf95-01227ea2c571",
+  "status": "success",
+  "detections": [
+   "picture on cuda:0, model weights on cuda:0",
+   "picture on cuda:0, model weights on cuda:0"
+  ],
+  "gpu_visible": true,
+  "CUDA_VISIBLE_DEVICES": null,
+  "torch_threads": 12,
+  "torch_gpu_memory_MiB": 107.77,
+  "found": 7,
+  "segs": [
+   {
+    "label": "face",
+    "bbox": [
+     830.19189453125,
+     111.688720703125,
+     885.089111328125,
+     184.8130645751953
+    ],
+    "confidence": 0.8587957620620728,
+    "crop_region": [
+     775,
+     38,
+     939,
+     257
+    ],
+    "mask_area": 5395.0,
+    "mask_sha256": "d55f90956fc435fc82e067c0f966e550981292dc7ecaf4a4b6f9e69264c7f749"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     313.3326110839844,
+     137.42552185058594,
+     365.53656005859375,
+     206.70721435546875
+    ],
+    "confidence": 0.8533974885940552,
+    "crop_region": [
+     261,
+     68,
+     417,
+     275
+    ],
+    "mask_area": 4898.0,
+    "mask_sha256": "5301e5006f178066ea6f59868fbde645b599b6594d72cf559f0566209ffefa3a"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     184.86753845214844,
+     101.11900329589844,
+     239.32992553710938,
+     176.6835174560547
+    ],
+    "confidence": 0.8521183729171753,
+    "crop_region": [
+     130,
+     25,
+     293,
+     251
+    ],
+    "mask_area": 5525.0,
+    "mask_sha256": "8e4089e2e5a1a8a3bd0fa9233ddf52141e5a4c67c4e9769bab01696dbf30df7c"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     974.1090087890625,
+     109.94454956054688,
+     1030.5374755859375,
+     184.37010192871094
+    ],
+    "confidence": 0.8504208326339722,
+    "crop_region": [
+     917,
+     35,
+     1086,
+     258
+    ],
+    "mask_area": 5610.0,
+    "mask_sha256": "874099aea07ee24063d0926b4c8bd29442c70acf980b294d0f8b98ad6dd7013d"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     573.767822265625,
+     128.3995361328125,
+     622.9066772460938,
+     194.13711547851562
+    ],
+    "confidence": 0.8480004668235779,
+    "crop_region": [
+     524,
+     62,
+     671,
+     259
+    ],
+    "mask_area": 4484.0,
+    "mask_sha256": "e536c40a158d100c702d3d2311c5be803069d5fa04f569f44ed2a03d03aeb06a"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     434.86407470703125,
+     117.8694076538086,
+     485.084716796875,
+     185.84124755859375
+    ],
+    "confidence": 0.8478155136108398,
+    "crop_region": [
+     384,
+     49,
+     534,
+     252
+    ],
+    "mask_area": 4758.0,
+    "mask_sha256": "cb3ffa5c9ebb79c2f935689d586bc9538e597a6accc7c4f681f5983f37f2151a"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     713.6607055664062,
+     149.267822265625,
+     761.635009765625,
+     215.28482055664062
+    ],
+    "confidence": 0.836389422416687,
+    "crop_region": [
+     665,
+     83,
+     808,
+     281
+    ],
+    "mask_area": 4408.0,
+    "mask_sha256": "e11098c3e66daf566815aacc404071c8c03b60fbb83197db89b725dcaaa401ce"
+   }
+  ]
+ },
+ {
+  "run": "detection",
+  "model": "segm/person_yolov8m-seg.pt",
+  "device_mode": null,
+  "output": "BBOX_DETECTOR",
+  "http": 200,
+  "prompt_id": "89f30fbb-0d16-492e-98d9-49360ae6f05f",
+  "status": "success",
+  "detections": [
+   "picture on cuda:0, model weights on cuda:0",
+   "picture on cuda:0, model weights on cuda:0"
+  ],
+  "gpu_visible": true,
+  "CUDA_VISIBLE_DEVICES": null,
+  "torch_threads": 12,
+  "torch_gpu_memory_MiB": 114.95,
+  "found": 7,
+  "segs": [
+   {
+    "label": "person",
+    "bbox": [
+     938.0499877929688,
+     78.995361328125,
+     1126.2032470703125,
+     757.5734252929688
+    ],
+    "confidence": 0.9026458859443665,
+    "crop_region": [
+     651,
+     0,
+     1216,
+     832
+    ],
+    "mask_area": 136422.0,
+    "mask_sha256": "af7dd6cd1c8153f48252c97fd474f0bc4cf1b88ed9946173c2fa856a7d96ea97"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     71.33836364746094,
+     73.07421112060547,
+     255.0240020751953,
+     775.6760864257812
+    ],
+    "confidence": 0.8980560898780823,
+    "crop_region": [
+     0,
+     0,
+     551,
+     832
+    ],
+    "mask_area": 138128.0,
+    "mask_sha256": "9fe8bd7fa882dbf05ff587a72f6b18a2cf2408b44dd6131ca152fa4b9f3a27c1"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     650.64501953125,
+     126.87787628173828,
+     827.777587890625,
+     754.5938720703125
+    ],
+    "confidence": 0.894961953163147,
+    "crop_region": [
+     473,
+     0,
+     1004,
+     832
+    ],
+    "mask_area": 119306.0,
+    "mask_sha256": "05df0bd8d129c81189b72c7e49b4765a849f7cbf8f9a6e2bcf081621d7e14434"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     500.79681396484375,
+     110.40525817871094,
+     670.2031860351562,
+     760.0595703125
+    ],
+    "confidence": 0.8855379223823547,
+    "crop_region": [
+     331,
+     0,
+     839,
+     832
+    ],
+    "mask_area": 118800.0,
+    "mask_sha256": "3a4a033342d42611b49756beaf9ca3224c691f4d3018d6765b66925cf99e729d"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     775.8796997070312,
+     81.92584228515625,
+     945.6801147460938,
+     746.7413940429688
+    ],
+    "confidence": 0.8754090666770935,
+    "crop_region": [
+     606,
+     0,
+     1115,
+     832
+    ],
+    "mask_area": 121500.0,
+    "mask_sha256": "0bb0f8fca3fed97285a2a8422752e1cbbc8e217f7740030e0891df6867b1ef69"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     233.05685424804688,
+     119.5181655883789,
+     397.46343994140625,
+     757.936279296875
+    ],
+    "confidence": 0.8576105833053589,
+    "crop_region": [
+     68,
+     0,
+     561,
+     832
+    ],
+    "mask_area": 112752.0,
+    "mask_sha256": "b58020eda68c853151f52dc0e6d09dbb44dd41ade2d80d5ee88a30144a979587"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     374.7469177246094,
+     97.76522827148438,
+     518.4774780273438,
+     754.262451171875
+    ],
+    "confidence": 0.8438661098480225,
+    "crop_region": [
+     231,
+     0,
+     662,
+     832
+    ],
+    "mask_area": 102718.0,
+    "mask_sha256": "3ba03de993e164e8ebceac94f20111ce9ed4d97b434e6e20380cce10e24bad07"
+   }
+  ]
+ },
+ {
+  "run": "detection",
+  "model": "segm/person_yolov8m-seg.pt",
+  "device_mode": null,
+  "output": "SEGM_DETECTOR",
+  "http": 200,
+  "prompt_id": "89f30fbb-0d16-492e-98d9-49360ae6f05f",
+  "status": "success",
+  "detections": [
+   "picture on cuda:0, model weights on cuda:0"
+  ],
+  "gpu_visible": true,
+  "CUDA_VISIBLE_DEVICES": null,
+  "torch_threads": 12,
+  "torch_gpu_memory_MiB": 114.95,
+  "found": 7,
+  "segs": [
+   {
+    "label": "person",
+    "bbox": [
+     938.0499877929688,
+     78.995361328125,
+     1126.2032470703125,
+     757.5734252929688
+    ],
+    "confidence": 0.9026458859443665,
+    "crop_region": [
+     651,
+     0,
+     1216,
+     832
+    ],
+    "mask_area": 96176.0,
+    "mask_sha256": "3e72bd65cd989d56916850d2a2bd872e9593c88ff660efe16ffe24b6c70ec432"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     71.33836364746094,
+     73.07421112060547,
+     255.0240020751953,
+     775.6760864257812
+    ],
+    "confidence": 0.8980560898780823,
+    "crop_region": [
+     0,
+     0,
+     551,
+     832
+    ],
+    "mask_area": 88194.0,
+    "mask_sha256": "009f6f75b4bcfa37f497ff85af35533a9ca2bd0162c2082043595a361f7d2dd7"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     650.64501953125,
+     126.87787628173828,
+     827.777587890625,
+     754.5938720703125
+    ],
+    "confidence": 0.894961953163147,
+    "crop_region": [
+     473,
+     0,
+     1004,
+     832
+    ],
+    "mask_area": 81085.0,
+    "mask_sha256": "481c4d1324c8e357836c5e2ffcc3f21d4825f7a343cc4071158635093d93e030"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     500.79681396484375,
+     110.40525817871094,
+     670.2031860351562,
+     760.0595703125
+    ],
+    "confidence": 0.8855379223823547,
+    "crop_region": [
+     331,
+     0,
+     839,
+     832
+    ],
+    "mask_area": 87832.0,
+    "mask_sha256": "fdfab0bbcc2095e9b086cff5da626ada6e12e4e04f3f3f103b7443418ea39d53"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     775.8796997070312,
+     81.92584228515625,
+     945.6801147460938,
+     746.7413940429688
+    ],
+    "confidence": 0.8754090666770935,
+    "crop_region": [
+     606,
+     0,
+     1115,
+     832
+    ],
+    "mask_area": 86013.0,
+    "mask_sha256": "51b72f96bfaa6b45d478bc5e7396cf6b5675f39cb382e8e49afccaac0188c8a9"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     233.05685424804688,
+     119.5181655883789,
+     397.46343994140625,
+     757.936279296875
+    ],
+    "confidence": 0.8576105833053589,
+    "crop_region": [
+     68,
+     0,
+     561,
+     832
+    ],
+    "mask_area": 80001.0,
+    "mask_sha256": "749105ad6bfe822e08332cedad6a86ea5c3af4ffd7f771489db139b901de087e"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     374.7469177246094,
+     97.76522827148438,
+     518.4774780273438,
+     754.262451171875
+    ],
+    "confidence": 0.8438661098480225,
+    "crop_region": [
+     231,
+     0,
+     662,
+     832
+    ],
+    "mask_area": 77536.0,
+    "mask_sha256": "882c1ac6de9c1a3ef996210a8e30f2591e5159ab973098ea4c7021104c20d81d"
+   }
+  ]
+ },
+ {
+  "run": "detection",
+  "model": "bbox/face_yolov8m.pt",
+  "device_mode": "AUTO",
+  "output": "BBOX_DETECTOR",
+  "http": 200,
+  "prompt_id": "e1405d43-697b-46ff-8d88-884d52fc5c93",
+  "status": "success",
+  "detections": [
+   "picture on cuda:0, model weights on cuda:0",
+   "picture on cuda:0, model weights on cuda:0"
+  ],
+  "gpu_visible": true,
+  "CUDA_VISIBLE_DEVICES": null,
+  "torch_threads": 12,
+  "torch_gpu_memory_MiB": 107.77,
+  "found": 7,
+  "segs": [
+   {
+    "label": "face",
+    "bbox": [
+     830.19189453125,
+     111.688720703125,
+     885.089111328125,
+     184.8130645751953
+    ],
+    "confidence": 0.8587957620620728,
+    "crop_region": [
+     775,
+     38,
+     939,
+     257
+    ],
+    "mask_area": 5395.0,
+    "mask_sha256": "d55f90956fc435fc82e067c0f966e550981292dc7ecaf4a4b6f9e69264c7f749"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     313.3326110839844,
+     137.42552185058594,
+     365.53656005859375,
+     206.70721435546875
+    ],
+    "confidence": 0.8533974885940552,
+    "crop_region": [
+     261,
+     68,
+     417,
+     275
+    ],
+    "mask_area": 4898.0,
+    "mask_sha256": "5301e5006f178066ea6f59868fbde645b599b6594d72cf559f0566209ffefa3a"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     184.86753845214844,
+     101.11900329589844,
+     239.32992553710938,
+     176.6835174560547
+    ],
+    "confidence": 0.8521183729171753,
+    "crop_region": [
+     130,
+     25,
+     293,
+     251
+    ],
+    "mask_area": 5525.0,
+    "mask_sha256": "8e4089e2e5a1a8a3bd0fa9233ddf52141e5a4c67c4e9769bab01696dbf30df7c"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     974.1090087890625,
+     109.94454956054688,
+     1030.5374755859375,
+     184.37010192871094
+    ],
+    "confidence": 0.8504208326339722,
+    "crop_region": [
+     917,
+     35,
+     1086,
+     258
+    ],
+    "mask_area": 5610.0,
+    "mask_sha256": "874099aea07ee24063d0926b4c8bd29442c70acf980b294d0f8b98ad6dd7013d"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     573.767822265625,
+     128.3995361328125,
+     622.9066772460938,
+     194.13711547851562
+    ],
+    "confidence": 0.8480004668235779,
+    "crop_region": [
+     524,
+     62,
+     671,
+     259
+    ],
+    "mask_area": 4484.0,
+    "mask_sha256": "e536c40a158d100c702d3d2311c5be803069d5fa04f569f44ed2a03d03aeb06a"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     434.86407470703125,
+     117.8694076538086,
+     485.084716796875,
+     185.84124755859375
+    ],
+    "confidence": 0.8478155136108398,
+    "crop_region": [
+     384,
+     49,
+     534,
+     252
+    ],
+    "mask_area": 4758.0,
+    "mask_sha256": "cb3ffa5c9ebb79c2f935689d586bc9538e597a6accc7c4f681f5983f37f2151a"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     713.6607055664062,
+     149.267822265625,
+     761.635009765625,
+     215.28482055664062
+    ],
+    "confidence": 0.836389422416687,
+    "crop_region": [
+     665,
+     83,
+     808,
+     281
+    ],
+    "mask_area": 4408.0,
+    "mask_sha256": "e11098c3e66daf566815aacc404071c8c03b60fbb83197db89b725dcaaa401ce"
+   }
+  ]
+ },
+ {
+  "run": "detection",
+  "model": "segm/person_yolov8m-seg.pt",
+  "device_mode": "AUTO",
+  "output": "BBOX_DETECTOR",
+  "http": 200,
+  "prompt_id": "683fee7d-dea2-4099-ab2d-faf08a8e6271",
+  "status": "success",
+  "detections": [
+   "picture on cuda:0, model weights on cuda:0",
+   "picture on cuda:0, model weights on cuda:0"
+  ],
+  "gpu_visible": true,
+  "CUDA_VISIBLE_DEVICES": null,
+  "torch_threads": 12,
+  "torch_gpu_memory_MiB": 114.95,
+  "found": 7,
+  "segs": [
+   {
+    "label": "person",
+    "bbox": [
+     938.0499877929688,
+     78.995361328125,
+     1126.2032470703125,
+     757.5734252929688
+    ],
+    "confidence": 0.9026458859443665,
+    "crop_region": [
+     651,
+     0,
+     1216,
+     832
+    ],
+    "mask_area": 136422.0,
+    "mask_sha256": "af7dd6cd1c8153f48252c97fd474f0bc4cf1b88ed9946173c2fa856a7d96ea97"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     71.33836364746094,
+     73.07421112060547,
+     255.0240020751953,
+     775.6760864257812
+    ],
+    "confidence": 0.8980560898780823,
+    "crop_region": [
+     0,
+     0,
+     551,
+     832
+    ],
+    "mask_area": 138128.0,
+    "mask_sha256": "9fe8bd7fa882dbf05ff587a72f6b18a2cf2408b44dd6131ca152fa4b9f3a27c1"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     650.64501953125,
+     126.87787628173828,
+     827.777587890625,
+     754.5938720703125
+    ],
+    "confidence": 0.894961953163147,
+    "crop_region": [
+     473,
+     0,
+     1004,
+     832
+    ],
+    "mask_area": 119306.0,
+    "mask_sha256": "05df0bd8d129c81189b72c7e49b4765a849f7cbf8f9a6e2bcf081621d7e14434"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     500.79681396484375,
+     110.40525817871094,
+     670.2031860351562,
+     760.0595703125
+    ],
+    "confidence": 0.8855379223823547,
+    "crop_region": [
+     331,
+     0,
+     839,
+     832
+    ],
+    "mask_area": 118800.0,
+    "mask_sha256": "3a4a033342d42611b49756beaf9ca3224c691f4d3018d6765b66925cf99e729d"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     775.8796997070312,
+     81.92584228515625,
+     945.6801147460938,
+     746.7413940429688
+    ],
+    "confidence": 0.8754090666770935,
+    "crop_region": [
+     606,
+     0,
+     1115,
+     832
+    ],
+    "mask_area": 121500.0,
+    "mask_sha256": "0bb0f8fca3fed97285a2a8422752e1cbbc8e217f7740030e0891df6867b1ef69"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     233.05685424804688,
+     119.5181655883789,
+     397.46343994140625,
+     757.936279296875
+    ],
+    "confidence": 0.8576105833053589,
+    "crop_region": [
+     68,
+     0,
+     561,
+     832
+    ],
+    "mask_area": 112752.0,
+    "mask_sha256": "b58020eda68c853151f52dc0e6d09dbb44dd41ade2d80d5ee88a30144a979587"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     374.7469177246094,
+     97.76522827148438,
+     518.4774780273438,
+     754.262451171875
+    ],
+    "confidence": 0.8438661098480225,
+    "crop_region": [
+     231,
+     0,
+     662,
+     832
+    ],
+    "mask_area": 102718.0,
+    "mask_sha256": "3ba03de993e164e8ebceac94f20111ce9ed4d97b434e6e20380cce10e24bad07"
+   }
+  ]
+ },
+ {
+  "run": "detection",
+  "model": "segm/person_yolov8m-seg.pt",
+  "device_mode": "AUTO",
+  "output": "SEGM_DETECTOR",
+  "http": 200,
+  "prompt_id": "683fee7d-dea2-4099-ab2d-faf08a8e6271",
+  "status": "success",
+  "detections": [
+   "picture on cuda:0, model weights on cuda:0"
+  ],
+  "gpu_visible": true,
+  "CUDA_VISIBLE_DEVICES": null,
+  "torch_threads": 12,
+  "torch_gpu_memory_MiB": 114.95,
+  "found": 7,
+  "segs": [
+   {
+    "label": "person",
+    "bbox": [
+     938.0499877929688,
+     78.995361328125,
+     1126.2032470703125,
+     757.5734252929688
+    ],
+    "confidence": 0.9026458859443665,
+    "crop_region": [
+     651,
+     0,
+     1216,
+     832
+    ],
+    "mask_area": 96176.0,
+    "mask_sha256": "3e72bd65cd989d56916850d2a2bd872e9593c88ff660efe16ffe24b6c70ec432"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     71.33836364746094,
+     73.07421112060547,
+     255.0240020751953,
+     775.6760864257812
+    ],
+    "confidence": 0.8980560898780823,
+    "crop_region": [
+     0,
+     0,
+     551,
+     832
+    ],
+    "mask_area": 88194.0,
+    "mask_sha256": "009f6f75b4bcfa37f497ff85af35533a9ca2bd0162c2082043595a361f7d2dd7"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     650.64501953125,
+     126.87787628173828,
+     827.777587890625,
+     754.5938720703125
+    ],
+    "confidence": 0.894961953163147,
+    "crop_region": [
+     473,
+     0,
+     1004,
+     832
+    ],
+    "mask_area": 81085.0,
+    "mask_sha256": "481c4d1324c8e357836c5e2ffcc3f21d4825f7a343cc4071158635093d93e030"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     500.79681396484375,
+     110.40525817871094,
+     670.2031860351562,
+     760.0595703125
+    ],
+    "confidence": 0.8855379223823547,
+    "crop_region": [
+     331,
+     0,
+     839,
+     832
+    ],
+    "mask_area": 87832.0,
+    "mask_sha256": "fdfab0bbcc2095e9b086cff5da626ada6e12e4e04f3f3f103b7443418ea39d53"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     775.8796997070312,
+     81.92584228515625,
+     945.6801147460938,
+     746.7413940429688
+    ],
+    "confidence": 0.8754090666770935,
+    "crop_region": [
+     606,
+     0,
+     1115,
+     832
+    ],
+    "mask_area": 86013.0,
+    "mask_sha256": "51b72f96bfaa6b45d478bc5e7396cf6b5675f39cb382e8e49afccaac0188c8a9"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     233.05685424804688,
+     119.5181655883789,
+     397.46343994140625,
+     757.936279296875
+    ],
+    "confidence": 0.8576105833053589,
+    "crop_region": [
+     68,
+     0,
+     561,
+     832
+    ],
+    "mask_area": 80001.0,
+    "mask_sha256": "749105ad6bfe822e08332cedad6a86ea5c3af4ffd7f771489db139b901de087e"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     374.7469177246094,
+     97.76522827148438,
+     518.4774780273438,
+     754.262451171875
+    ],
+    "confidence": 0.8438661098480225,
+    "crop_region": [
+     231,
+     0,
+     662,
+     832
+    ],
+    "mask_area": 77536.0,
+    "mask_sha256": "882c1ac6de9c1a3ef996210a8e30f2591e5159ab973098ea4c7021104c20d81d"
+   }
+  ]
+ },
+ {
+  "run": "detection",
+  "model": "bbox/face_yolov8m.pt",
+  "device_mode": "CPU",
+  "output": "BBOX_DETECTOR",
+  "http": 200,
+  "prompt_id": "3b3922b0-f0d1-411c-9cd3-3dd5489b2ada",
+  "status": "success",
+  "detections": [
+   "picture on cuda:0, model weights on cuda:0",
+   "picture on cuda:0, model weights on cuda:0"
+  ],
+  "gpu_visible": true,
+  "CUDA_VISIBLE_DEVICES": null,
+  "torch_threads": 12,
+  "torch_gpu_memory_MiB": 107.77,
+  "found": 7,
+  "segs": [
+   {
+    "label": "face",
+    "bbox": [
+     830.19189453125,
+     111.688720703125,
+     885.089111328125,
+     184.8130645751953
+    ],
+    "confidence": 0.8587957620620728,
+    "crop_region": [
+     775,
+     38,
+     939,
+     257
+    ],
+    "mask_area": 5395.0,
+    "mask_sha256": "d55f90956fc435fc82e067c0f966e550981292dc7ecaf4a4b6f9e69264c7f749"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     313.3326110839844,
+     137.42552185058594,
+     365.53656005859375,
+     206.70721435546875
+    ],
+    "confidence": 0.8533974885940552,
+    "crop_region": [
+     261,
+     68,
+     417,
+     275
+    ],
+    "mask_area": 4898.0,
+    "mask_sha256": "5301e5006f178066ea6f59868fbde645b599b6594d72cf559f0566209ffefa3a"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     184.86753845214844,
+     101.11900329589844,
+     239.32992553710938,
+     176.6835174560547
+    ],
+    "confidence": 0.8521183729171753,
+    "crop_region": [
+     130,
+     25,
+     293,
+     251
+    ],
+    "mask_area": 5525.0,
+    "mask_sha256": "8e4089e2e5a1a8a3bd0fa9233ddf52141e5a4c67c4e9769bab01696dbf30df7c"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     974.1090087890625,
+     109.94454956054688,
+     1030.5374755859375,
+     184.37010192871094
+    ],
+    "confidence": 0.8504208326339722,
+    "crop_region": [
+     917,
+     35,
+     1086,
+     258
+    ],
+    "mask_area": 5610.0,
+    "mask_sha256": "874099aea07ee24063d0926b4c8bd29442c70acf980b294d0f8b98ad6dd7013d"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     573.767822265625,
+     128.3995361328125,
+     622.9066772460938,
+     194.13711547851562
+    ],
+    "confidence": 0.8480004668235779,
+    "crop_region": [
+     524,
+     62,
+     671,
+     259
+    ],
+    "mask_area": 4484.0,
+    "mask_sha256": "e536c40a158d100c702d3d2311c5be803069d5fa04f569f44ed2a03d03aeb06a"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     434.86407470703125,
+     117.8694076538086,
+     485.084716796875,
+     185.84124755859375
+    ],
+    "confidence": 0.8478155136108398,
+    "crop_region": [
+     384,
+     49,
+     534,
+     252
+    ],
+    "mask_area": 4758.0,
+    "mask_sha256": "cb3ffa5c9ebb79c2f935689d586bc9538e597a6accc7c4f681f5983f37f2151a"
+   },
+   {
+    "label": "face",
+    "bbox": [
+     713.6607055664062,
+     149.267822265625,
+     761.635009765625,
+     215.28482055664062
+    ],
+    "confidence": 0.836389422416687,
+    "crop_region": [
+     665,
+     83,
+     808,
+     281
+    ],
+    "mask_area": 4408.0,
+    "mask_sha256": "e11098c3e66daf566815aacc404071c8c03b60fbb83197db89b725dcaaa401ce"
+   }
+  ]
+ },
+ {
+  "run": "detection",
+  "model": "segm/person_yolov8m-seg.pt",
+  "device_mode": "CPU",
+  "output": "BBOX_DETECTOR",
+  "http": 200,
+  "prompt_id": "8a27c1be-2ded-499b-a861-3e4818560497",
+  "status": "success",
+  "detections": [
+   "picture on cuda:0, model weights on cuda:0",
+   "picture on cuda:0, model weights on cuda:0"
+  ],
+  "gpu_visible": true,
+  "CUDA_VISIBLE_DEVICES": null,
+  "torch_threads": 12,
+  "torch_gpu_memory_MiB": 114.95,
+  "found": 7,
+  "segs": [
+   {
+    "label": "person",
+    "bbox": [
+     938.0499877929688,
+     78.995361328125,
+     1126.2032470703125,
+     757.5734252929688
+    ],
+    "confidence": 0.9026458859443665,
+    "crop_region": [
+     651,
+     0,
+     1216,
+     832
+    ],
+    "mask_area": 136422.0,
+    "mask_sha256": "af7dd6cd1c8153f48252c97fd474f0bc4cf1b88ed9946173c2fa856a7d96ea97"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     71.33836364746094,
+     73.07421112060547,
+     255.0240020751953,
+     775.6760864257812
+    ],
+    "confidence": 0.8980560898780823,
+    "crop_region": [
+     0,
+     0,
+     551,
+     832
+    ],
+    "mask_area": 138128.0,
+    "mask_sha256": "9fe8bd7fa882dbf05ff587a72f6b18a2cf2408b44dd6131ca152fa4b9f3a27c1"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     650.64501953125,
+     126.87787628173828,
+     827.777587890625,
+     754.5938720703125
+    ],
+    "confidence": 0.894961953163147,
+    "crop_region": [
+     473,
+     0,
+     1004,
+     832
+    ],
+    "mask_area": 119306.0,
+    "mask_sha256": "05df0bd8d129c81189b72c7e49b4765a849f7cbf8f9a6e2bcf081621d7e14434"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     500.79681396484375,
+     110.40525817871094,
+     670.2031860351562,
+     760.0595703125
+    ],
+    "confidence": 0.8855379223823547,
+    "crop_region": [
+     331,
+     0,
+     839,
+     832
+    ],
+    "mask_area": 118800.0,
+    "mask_sha256": "3a4a033342d42611b49756beaf9ca3224c691f4d3018d6765b66925cf99e729d"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     775.8796997070312,
+     81.92584228515625,
+     945.6801147460938,
+     746.7413940429688
+    ],
+    "confidence": 0.8754090666770935,
+    "crop_region": [
+     606,
+     0,
+     1115,
+     832
+    ],
+    "mask_area": 121500.0,
+    "mask_sha256": "0bb0f8fca3fed97285a2a8422752e1cbbc8e217f7740030e0891df6867b1ef69"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     233.05685424804688,
+     119.5181655883789,
+     397.46343994140625,
+     757.936279296875
+    ],
+    "confidence": 0.8576105833053589,
+    "crop_region": [
+     68,
+     0,
+     561,
+     832
+    ],
+    "mask_area": 112752.0,
+    "mask_sha256": "b58020eda68c853151f52dc0e6d09dbb44dd41ade2d80d5ee88a30144a979587"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     374.7469177246094,
+     97.76522827148438,
+     518.4774780273438,
+     754.262451171875
+    ],
+    "confidence": 0.8438661098480225,
+    "crop_region": [
+     231,
+     0,
+     662,
+     832
+    ],
+    "mask_area": 102718.0,
+    "mask_sha256": "3ba03de993e164e8ebceac94f20111ce9ed4d97b434e6e20380cce10e24bad07"
+   }
+  ]
+ },
+ {
+  "run": "detection",
+  "model": "segm/person_yolov8m-seg.pt",
+  "device_mode": "CPU",
+  "output": "SEGM_DETECTOR",
+  "http": 200,
+  "prompt_id": "8a27c1be-2ded-499b-a861-3e4818560497",
+  "status": "success",
+  "detections": [
+   "picture on cuda:0, model weights on cuda:0"
+  ],
+  "gpu_visible": true,
+  "CUDA_VISIBLE_DEVICES": null,
+  "torch_threads": 12,
+  "torch_gpu_memory_MiB": 114.95,
+  "found": 7,
+  "segs": [
+   {
+    "label": "person",
+    "bbox": [
+     938.0499877929688,
+     78.995361328125,
+     1126.2032470703125,
+     757.5734252929688
+    ],
+    "confidence": 0.9026458859443665,
+    "crop_region": [
+     651,
+     0,
+     1216,
+     832
+    ],
+    "mask_area": 96176.0,
+    "mask_sha256": "3e72bd65cd989d56916850d2a2bd872e9593c88ff660efe16ffe24b6c70ec432"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     71.33836364746094,
+     73.07421112060547,
+     255.0240020751953,
+     775.6760864257812
+    ],
+    "confidence": 0.8980560898780823,
+    "crop_region": [
+     0,
+     0,
+     551,
+     832
+    ],
+    "mask_area": 88194.0,
+    "mask_sha256": "009f6f75b4bcfa37f497ff85af35533a9ca2bd0162c2082043595a361f7d2dd7"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     650.64501953125,
+     126.87787628173828,
+     827.777587890625,
+     754.5938720703125
+    ],
+    "confidence": 0.894961953163147,
+    "crop_region": [
+     473,
+     0,
+     1004,
+     832
+    ],
+    "mask_area": 81085.0,
+    "mask_sha256": "481c4d1324c8e357836c5e2ffcc3f21d4825f7a343cc4071158635093d93e030"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     500.79681396484375,
+     110.40525817871094,
+     670.2031860351562,
+     760.0595703125
+    ],
+    "confidence": 0.8855379223823547,
+    "crop_region": [
+     331,
+     0,
+     839,
+     832
+    ],
+    "mask_area": 87832.0,
+    "mask_sha256": "fdfab0bbcc2095e9b086cff5da626ada6e12e4e04f3f3f103b7443418ea39d53"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     775.8796997070312,
+     81.92584228515625,
+     945.6801147460938,
+     746.7413940429688
+    ],
+    "confidence": 0.8754090666770935,
+    "crop_region": [
+     606,
+     0,
+     1115,
+     832
+    ],
+    "mask_area": 86013.0,
+    "mask_sha256": "51b72f96bfaa6b45d478bc5e7396cf6b5675f39cb382e8e49afccaac0188c8a9"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     233.05685424804688,
+     119.5181655883789,
+     397.46343994140625,
+     757.936279296875
+    ],
+    "confidence": 0.8576105833053589,
+    "crop_region": [
+     68,
+     0,
+     561,
+     832
+    ],
+    "mask_area": 80001.0,
+    "mask_sha256": "749105ad6bfe822e08332cedad6a86ea5c3af4ffd7f771489db139b901de087e"
+   },
+   {
+    "label": "person",
+    "bbox": [
+     374.7469177246094,
+     97.76522827148438,
+     518.4774780273438,
+     754.262451171875
+    ],
+    "confidence": 0.8438661098480225,
+    "crop_region": [
+     231,
+     0,
+     662,
+     832
+    ],
+    "mask_area": 77536.0,
+    "mask_sha256": "882c1ac6de9c1a3ef996210a8e30f2591e5159ab973098ea4c7021104c20d81d"
+   }
+  ]
+ },
+ {
+  "run": "a value outside the list",
+  "device_mode": "GPU",
+  "http": 200,
+  "status": "success",
+  "node_errors": []
+ },
+ {
+  "run": "FaceDetailer",
+  "model": "bbox/face_yolov8m.pt",
+  "device_mode": null,
+  "http": 200,
+  "prompt_id": "d39d671a-4eaa-4969-af0c-812fcb63d900",
+  "status": "success",
+  "faces": 7,
+  "device": [
+   "YOLO pass 1: picture on cuda:0, model weights on cuda:0",
+   "YOLO pass 2: picture on cuda:0, model weights on cuda:0",
+   "GPU visible to PyTorch: True",
+   "CUDA_VISIBLE_DEVICES: not set",
+   "torch threads: 12"
+  ],
+  "picture": "base-api-bbox-without.png"
+ },
+ {
+  "run": "FaceDetailer",
+  "model": "bbox/face_yolov8m.pt",
+  "device_mode": "AUTO",
+  "http": 200,
+  "prompt_id": "f46e1d6a-b00f-446d-9c82-fc3363c49998",
+  "status": "success",
+  "faces": 7,
+  "device": [
+   "YOLO pass 1: picture on cuda:0, model weights on cuda:0",
+   "YOLO pass 2: picture on cuda:0, model weights on cuda:0",
+   "GPU visible to PyTorch: True",
+   "CUDA_VISIBLE_DEVICES: not set",
+   "torch threads: 12"
+  ],
+  "picture": "base-api-bbox-auto.png"
+ },
+ {
+  "run": "FaceDetailer",
+  "model": "bbox/face_yolov8m.pt",
+  "device_mode": "CPU",
+  "http": 200,
+  "prompt_id": "72161bdb-fca1-4c1c-a2d0-26955a3d1814",
+  "status": "success",
+  "faces": 7,
+  "device": [
+   "YOLO pass 1: picture on cuda:0, model weights on cuda:0",
+   "YOLO pass 2: picture on cuda:0, model weights on cuda:0",
+   "GPU visible to PyTorch: True",
+   "CUDA_VISIBLE_DEVICES: not set",
+   "torch threads: 12"
+  ],
+  "picture": "base-api-bbox-cpu.png"
+ },
+ {
+  "run": "FaceDetailer",
+  "model": "segm/person_yolov8m-seg.pt",
+  "device_mode": null,
+  "http": 200,
+  "prompt_id": "e0b345e0-bc6a-4fec-b062-f3d06fe0f758",
+  "status": "success",
+  "faces": 7,
+  "device": [
+   "YOLO pass 1: picture on cuda:0, model weights on cuda:0",
+   "YOLO pass 2: picture on cuda:0, model weights on cuda:0",
+   "YOLO pass 3: picture on cuda:0, model weights on cuda:0",
+   "GPU visible to PyTorch: True",
+   "CUDA_VISIBLE_DEVICES: not set",
+   "torch threads: 12"
+  ],
+  "picture": "base-api-segm-without.png"
+ },
+ {
+  "run": "FaceDetailer",
+  "model": "segm/person_yolov8m-seg.pt",
+  "device_mode": "AUTO",
+  "http": 200,
+  "prompt_id": "6eaf8020-0129-4ab2-a4ab-a39763400842",
+  "status": "success",
+  "faces": 7,
+  "device": [
+   "YOLO pass 1: picture on cuda:0, model weights on cuda:0",
+   "YOLO pass 2: picture on cuda:0, model weights on cuda:0",
+   "YOLO pass 3: picture on cuda:0, model weights on cuda:0",
+   "GPU visible to PyTorch: True",
+   "CUDA_VISIBLE_DEVICES: not set",
+   "torch threads: 12"
+  ],
+  "picture": "base-api-segm-auto.png"
+ },
+ {
+  "run": "FaceDetailer",
+  "model": "segm/person_yolov8m-seg.pt",
+  "device_mode": "CPU",
+  "http": 200,
+  "prompt_id": "87bb9c40-8f53-43b9-a4f9-653fd3068809",
+  "status": "success",
+  "faces": 7,
+  "device": [
+   "YOLO pass 1: picture on cuda:0, model weights on cuda:0",
+   "YOLO pass 2: picture on cuda:0, model weights on cuda:0",
+   "YOLO pass 3: picture on cuda:0, model weights on cuda:0",
+   "GPU visible to PyTorch: True",
+   "CUDA_VISIBLE_DEVICES: not set",
+   "torch threads: 12"
+  ],
+  "picture": "base-api-segm-cpu.png"
+ },
+ {
+  "run": "control",
+  "when": "after-the-prompts",
+  "http": 200,
+  "prompt_id": "6335eb51-da72-4f40-a22a-6c5745cc265b",
+  "status": "success",
+  "picture": "base-control-after-the-prompts.png"
+ }
+]

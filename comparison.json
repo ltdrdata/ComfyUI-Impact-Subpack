@@ -1,0 +1,363 @@
+[
+ {
+  "what": "control, first: base and head",
+  "a": "base-control-first.png",
+  "b": "head-control-first.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "control, after-the-prompts: base and head",
+  "a": "base-control-after-the-prompts.png",
+  "b": "head-control-after-the-prompts.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "control, after-the-page: base and head",
+  "a": "base-control-after-the-page.png",
+  "b": "head-control-after-the-page.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "control on base: first and after-the-prompts",
+  "a": "base-control-first.png",
+  "b": "base-control-after-the-prompts.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "control on base: first and after-the-page",
+  "a": "base-control-first.png",
+  "b": "base-control-after-the-page.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "control on head: first and after-the-prompts",
+  "a": "head-control-first.png",
+  "b": "head-control-after-the-prompts.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "control on head: first and after-the-page",
+  "a": "head-control-first.png",
+  "b": "head-control-after-the-page.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "what the control draws: the input picture against the control",
+  "a": "friends.png",
+  "b": "base-control-first.png",
+  "pixels": 1011712,
+  "differ": 69973,
+  "differ_percent": 6.92,
+  "differ_by_more_than_8": 48140,
+  "more_than_8_percent": 4.76,
+  "largest": 162
+ },
+ {
+  "what": "page: old workflow, base and head",
+  "a": "base-page-old.png",
+  "b": "head-page-old.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "page: AUTO again, base and head",
+  "a": "base-page-old.png",
+  "b": "head-page-auto-again.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "page: CPU against AUTO, bbox model",
+  "a": "head-page-cpu.png",
+  "b": "head-page-old.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "page, mask of the faces: AUTO on head against base",
+  "a": "base-page-old-mask.png",
+  "b": "head-page-old-mask.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "page, mask of the faces: CPU against AUTO",
+  "a": "head-page-cpu-mask.png",
+  "b": "head-page-old-mask.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "page, mask of the faces: AUTO again against base",
+  "a": "base-page-old-mask.png",
+  "b": "head-page-auto-again-mask.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "API, bbox model: prompt without device_mode, base and head",
+  "a": "base-api-bbox-without.png",
+  "b": "head-api-bbox-without.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "API, bbox model: AUTO on head against base",
+  "a": "base-api-bbox-without.png",
+  "b": "head-api-bbox-auto.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "API, bbox model: CPU against AUTO",
+  "a": "head-api-bbox-cpu.png",
+  "b": "head-api-bbox-auto.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "API, segm model: prompt without device_mode, base and head",
+  "a": "base-api-segm-without.png",
+  "b": "head-api-segm-without.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "API, segm model: AUTO on head against base",
+  "a": "base-api-segm-without.png",
+  "b": "head-api-segm-auto.png",
+  "pixels": 1011712,
+  "differ": 0,
+  "differ_percent": 0.0,
+  "differ_by_more_than_8": 0,
+  "more_than_8_percent": 0.0,
+  "largest": 0
+ },
+ {
+  "what": "API, segm model: CPU against AUTO",
+  "a": "head-api-segm-cpu.png",
+  "b": "head-api-segm-auto.png",
+  "pixels": 1011712,
+  "differ": 521803,
+  "differ_percent": 51.58,
+  "differ_by_more_than_8": 38308,
+  "more_than_8_percent": 3.79,
+  "largest": 180
+ },
+ {
+  "what": "detection, bbox/face_yolov8m.pt, BBOX_DETECTOR: without device_mode, base and head",
+  "found": [
+   7,
+   7
+  ],
+  "equal_masks": 7,
+  "equal_crop_regions": 7,
+  "largest_box_difference_px": 0.0,
+  "largest_mask_area_difference_percent": 0.0
+ },
+ {
+  "what": "detection, bbox/face_yolov8m.pt, BBOX_DETECTOR: AUTO on head against base",
+  "found": [
+   7,
+   7
+  ],
+  "equal_masks": 7,
+  "equal_crop_regions": 7,
+  "largest_box_difference_px": 0.0,
+  "largest_mask_area_difference_percent": 0.0
+ },
+ {
+  "what": "detection, bbox/face_yolov8m.pt, BBOX_DETECTOR: CPU against AUTO",
+  "found": [
+   7,
+   7
+  ],
+  "equal_masks": 7,
+  "equal_crop_regions": 7,
+  "largest_box_difference_px": 0.00198,
+  "largest_mask_area_difference_percent": 0.0
+ },
+ {
+  "what": "detection, segm/person_yolov8m-seg.pt, BBOX_DETECTOR: without device_mode, base and head",
+  "found": [
+   7,
+   7
+  ],
+  "equal_masks": 7,
+  "equal_crop_regions": 7,
+  "largest_box_difference_px": 0.0,
+  "largest_mask_area_difference_percent": 0.0
+ },
+ {
+  "what": "detection, segm/person_yolov8m-seg.pt, BBOX_DETECTOR: AUTO on head against base",
+  "found": [
+   7,
+   7
+  ],
+  "equal_masks": 7,
+  "equal_crop_regions": 7,
+  "largest_box_difference_px": 0.0,
+  "largest_mask_area_difference_percent": 0.0
+ },
+ {
+  "what": "detection, segm/person_yolov8m-seg.pt, BBOX_DETECTOR: CPU against AUTO",
+  "found": [
+   7,
+   7
+  ],
+  "equal_masks": 7,
+  "equal_crop_regions": 7,
+  "largest_box_difference_px": 0.0105,
+  "largest_mask_area_difference_percent": 0.0
+ },
+ {
+  "what": "detection, segm/person_yolov8m-seg.pt, SEGM_DETECTOR: without device_mode, base and head",
+  "found": [
+   7,
+   7
+  ],
+  "equal_masks": 7,
+  "equal_crop_regions": 7,
+  "largest_box_difference_px": 0.0,
+  "largest_mask_area_difference_percent": 0.0
+ },
+ {
+  "what": "detection, segm/person_yolov8m-seg.pt, SEGM_DETECTOR: AUTO on head against base",
+  "found": [
+   7,
+   7
+  ],
+  "equal_masks": 7,
+  "equal_crop_regions": 7,
+  "largest_box_difference_px": 0.0,
+  "largest_mask_area_difference_percent": 0.0
+ },
+ {
+  "what": "detection, segm/person_yolov8m-seg.pt, SEGM_DETECTOR: CPU against AUTO",
+  "found": [
+   7,
+   7
+  ],
+  "equal_masks": 0,
+  "equal_crop_regions": 7,
+  "largest_box_difference_px": 0.0105,
+  "largest_mask_area_difference_percent": 2.04
+ },
+ {
+  "what": "masks of the segm model, SEGM_DETECTOR, person by person: AUTO on head against base",
+  "pixels_that_differ": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "of": [
+   96176,
+   88194,
+   81085,
+   87832,
+   86013,
+   80001,
+   77536
+  ]
+ },
+ {
+  "what": "masks of the segm model, SEGM_DETECTOR, person by person: CPU against AUTO",
+  "pixels_that_differ": [
+   1936,
+   946,
+   4,
+   448,
+   2468,
+   742,
+   2545
+  ],
+  "of": [
+   96176,
+   88194,
+   81085,
+   87832,
+   86013,
+   80001,
+   77536
+  ]
+ }
+]

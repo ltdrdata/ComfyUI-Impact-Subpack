@@ -1,0 +1,6 @@
+base: Subpack b4bf952, an export of the commit
+blob 680e7527bae2e4d6335ddb0da9e5a61cd18fed2c modules/subcore.py
+blob 01d59c9ddcaa38f8150526c703c5ab9c7a8312b8 modules/subpack_nodes.py
+Impact Pack 97a17a23
+{"os": "linux", "comfyui_version": "0.49.0", "python_version": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]", "pytorch_version": "2.10.0+cu128", "device": "cuda:0 NVIDIA GeForce RTX 4080 : cudaMallocAsync"}
+inputs of the node: {'required': ['model_name']}

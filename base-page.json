@@ -1,0 +1,80 @@
+{
+ "records": [
+  {
+   "step": "the workflow saved on the base is opened",
+   "widgets": [
+    [
+     "model_name",
+     "bbox/face_yolov8m.pt"
+    ]
+   ],
+   "node_size": [
+    330,
+    78
+   ]
+  },
+  {
+   "step": "run of the workflow saved on the base",
+   "prompt_id": "8cc8aacd-baf2-405f-9d1b-1d9a1eeb83fc",
+   "status": "success",
+   "errors": [],
+   "widgets": [
+    [
+     "model_name",
+     "bbox/face_yolov8m.pt"
+    ]
+   ],
+   "device": [
+    "YOLO pass 1: picture on cuda:0, model weights on cuda:0",
+    "YOLO pass 2: picture on cuda:0, model weights on cuda:0",
+    "GPU visible to PyTorch: True",
+    "CUDA_VISIBLE_DEVICES: not set",
+    "torch threads: 12"
+   ],
+   "picture": "base-page-old.png",
+   "mask": "base-page-old-mask.png"
+  },
+  {
+   "step": "a node right under the detector node",
+   "node_sizes": [
+    [
+     "UltralyticsDetectorProvider",
+     [
+      330,
+      78
+     ]
+    ],
+    [
+     "EmptyLatentImage",
+     [
+      330,
+      106
+     ]
+    ]
+   ]
+  },
+  {
+   "step": "control",
+   "prompt_id": "f45eef22-7885-47c0-b36a-8b0b33876bf2",
+   "status": "success",
+   "picture": "base-control-after-the-page.png"
+  },
+  {
+   "step": "requests of the page to other hosts, which the browser was started to block",
+   "asked": [
+    "api.comfy.org",
+    "cloud.comfy.org",
+    "huggingface.co",
+    "o4507954455314432.ingest.us.sentry.io"
+   ],
+   "answered": []
+  }
+ ],
+ "requests_by_host": {
+  "127.0.0.1:18202": 1880,
+  "cloud.comfy.org": 10,
+  "api.comfy.org": 6,
+  "huggingface.co": 4,
+  "o4507954455314432.ingest.us.sentry.io": 2
+ }
+}

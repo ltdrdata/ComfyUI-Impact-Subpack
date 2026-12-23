@@ -1,0 +1,38 @@
+{
+ "ultralytics": "8.4.21",
+ "model": "segm/person_yolov8m-seg.pt",
+ "device_mode": "CPU",
+ "against": "AUTO in the server run",
+ "rows": [
+  {
+   "cut": "crop_mask as it is on the CPU: rounded box edges",
+   "found": 7,
+   "masks_equal_to_AUTO": 0,
+   "pixels_that_differ_from_AUTO": [
+    1936,
+    946,
+    4,
+    448,
+    2468,
+    742,
+    2545
+   ],
+   "largest_area_difference_percent": 2.0369
+  },
+  {
+   "cut": "the cut of the CUDA branch: unrounded box edges",
+   "found": 7,
+   "masks_equal_to_AUTO": 4,
+   "pixels_that_differ_from_AUTO": [
+    0,
+    0,
+    4,
+    0,
+    42,
+    4,
+    0
+   ],
+   "largest_area_difference_percent": 0.0395
+  }
+ ]
+}

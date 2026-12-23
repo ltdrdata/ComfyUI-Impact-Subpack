@@ -1,0 +1,27 @@
+== Impact Pack 97a17a23, tests/test_e2e_sam_tutorials.py -k detector-png, with the Subpack: head 35b69a5
+tests/test_e2e_sam_tutorials.py::test_original_sam_tutorial[detector-png-positional] FAILED                                                                                                                                                     
+tests/test_e2e_sam_tutorials.py::test_original_sam_tutorial[detector-png-named] FAILED                                                                                                                                                          
+>           assert [widget["name"] for widget in actual["widgets"]] == names[node["type"]]
+E           AssertionError: assert ['model_name', 'device_mode'] == ['model_name']
+E             
+E             Left contains one more item: 'device_mode'
+E             
+E             Full diff:
+E               [
+E                   'model_name',
+E             +     'device_mode',
+E               ]
+>           assert [widget["name"] for widget in actual["widgets"]] == names[node["type"]]
+E           AssertionError: assert ['model_name', 'device_mode'] == ['model_name']
+E             
+E             Left contains one more item: 'device_mode'
+E             
+E             Full diff:
+E               [
+E                   'model_name',
+E             +     'device_mode',
+E               ]
+FAILED tests/test_e2e_sam_tutorials.py::test_original_sam_tutorial[detector-png-positional] - AssertionError: assert ['model_name', 'device_mode'] == ['model_name']
+FAILED tests/test_e2e_sam_tutorials.py::test_original_sam_tutorial[detector-png-named] - AssertionError: assert ['model_name', 'device_mode'] == ['model_name']
+2 failed, 2 deselected in 13.94s
+hosts that answered the page: ['127.0.0.1']

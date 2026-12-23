@@ -1,0 +1,297 @@
+{
+ "records": [
+  {
+   "step": "the workflow saved on the base is opened",
+   "widgets": [
+    [
+     "model_name",
+     "bbox/face_yolov8m.pt"
+    ],
+    [
+     "device_mode",
+     "AUTO"
+    ]
+   ],
+   "node_size": [
+    330,
+    102
+   ]
+  },
+  {
+   "step": "run of the workflow saved on the base",
+   "prompt_id": "b9728d91-c3ae-4b20-aeb0-c5c4e9b5b816",
+   "status": "success",
+   "errors": [],
+   "widgets": [
+    [
+     "model_name",
+     "bbox/face_yolov8m.pt"
+    ],
+    [
+     "device_mode",
+     "AUTO"
+    ]
+   ],
+   "device": [
+    "YOLO pass 1: picture on cuda:0, model weights on cuda:0",
+    "YOLO pass 2: picture on cuda:0, model weights on cuda:0",
+    "GPU visible to PyTorch: True",
+    "CUDA_VISIBLE_DEVICES: not set",
+    "torch threads: 12"
+   ],
+   "picture": "head-page-old.png",
+   "mask": "head-page-old-mask.png"
+  },
+  {
+   "step": "CPU chosen in the menu",
+   "menu": [
+    "AUTO",
+    "CPU"
+   ],
+   "widgets": [
+    [
+     "model_name",
+     "bbox/face_yolov8m.pt"
+    ],
+    [
+     "device_mode",
+     "CPU"
+    ]
+   ]
+  },
+  {
+   "step": "run on CPU",
+   "prompt_id": "b381fed3-a815-4db5-b05d-36e07e964b2c",
+   "status": "success",
+   "errors": [],
+   "widgets": [
+    [
+     "model_name",
+     "bbox/face_yolov8m.pt"
+    ],
+    [
+     "device_mode",
+     "CPU"
+    ]
+   ],
+   "device": [
+    "YOLO pass 1: picture on cpu, model weights on cpu",
+    "GPU visible to PyTorch: True",
+    "CUDA_VISIBLE_DEVICES: not set",
+    "torch threads: 12"
+   ],
+   "picture": "head-page-cpu.png",
+   "mask": "head-page-cpu-mask.png"
+  },
+  {
+   "step": "the workflow saved with CPU is opened in a new page",
+   "widgets": [
+    [
+     "model_name",
+     "bbox/face_yolov8m.pt"
+    ],
+    [
+     "device_mode",
+     "CPU"
+    ]
+   ]
+  },
+  {
+   "step": "AUTO chosen in the menu",
+   "menu": [
+    "AUTO",
+    "CPU"
+   ],
+   "widgets": [
+    [
+     "model_name",
+     "bbox/face_yolov8m.pt"
+    ],
+    [
+     "device_mode",
+     "AUTO"
+    ]
+   ]
+  },
+  {
+   "step": "run after AUTO is chosen again",
+   "prompt_id": "e37278f7-790e-40c3-8aac-5a9cf51b7970",
+   "status": "success",
+   "errors": [],
+   "widgets": [
+    [
+     "model_name",
+     "bbox/face_yolov8m.pt"
+    ],
+    [
+     "device_mode",
+     "AUTO"
+    ]
+   ],
+   "device": [
+    "YOLO pass 1: picture on cuda:0, model weights on cuda:0",
+    "YOLO pass 2: picture on cuda:0, model weights on cuda:0",
+    "GPU visible to PyTorch: True",
+    "CUDA_VISIBLE_DEVICES: not set",
+    "torch threads: 12"
+   ],
+   "picture": "head-page-auto-again.png",
+   "mask": "head-page-auto-again-mask.png"
+  },
+  {
+   "step": "values after opening",
+   "file": "old-workflow.json",
+   "restore_by_name": true,
+   "widgets": [
+    [
+     "model_name",
+     "bbox/face_yolov8m.pt"
+    ],
+    [
+     "device_mode",
+     "AUTO"
+    ]
+   ]
+  },
+  {
+   "step": "values after opening",
+   "file": "old-workflow-positional.json",
+   "restore_by_name": true,
+   "widgets": [
+    [
+     "model_name",
+     "bbox/face_yolov8m.pt"
+    ],
+    [
+     "device_mode",
+     "AUTO"
+    ]
+   ]
+  },
+  {
+   "step": "values after opening",
+   "file": "cpu-workflow.json",
+   "restore_by_name": true,
+   "widgets": [
+    [
+     "model_name",
+     "bbox/face_yolov8m.pt"
+    ],
+    [
+     "device_mode",
+     "CPU"
+    ]
+   ]
+  },
+  {
+   "step": "values after opening",
+   "file": "old-workflow.json",
+   "restore_by_name": false,
+   "widgets": [
+    [
+     "model_name",
+     "bbox/face_yolov8m.pt"
+    ],
+    [
+     "device_mode",
+     "AUTO"
+    ]
+   ]
+  },
+  {
+   "step": "values after opening",
+   "file": "old-workflow-positional.json",
+   "restore_by_name": false,
+   "widgets": [
+    [
+     "model_name",
+     "bbox/face_yolov8m.pt"
+    ],
+    [
+     "device_mode",
+     "AUTO"
+    ]
+   ]
+  },
+  {
+   "step": "values after opening",
+   "file": "cpu-workflow.json",
+   "restore_by_name": false,
+   "widgets": [
+    [
+     "model_name",
+     "bbox/face_yolov8m.pt"
+    ],
+    [
+     "device_mode",
+     "CPU"
+    ]
+   ]
+  },
+  {
+   "step": "a node right under the detector node",
+   "node_sizes": [
+    [
+     "UltralyticsDetectorProvider",
+     [
+      330,
+      102
+     ]
+    ],
+    [
+     "EmptyLatentImage",
+     [
+      330,
+      106
+     ]
+    ]
+   ]
+  },
+  {
+   "step": "the old workflow with Nodes 2.0",
+   "widgets": [
+    [
+     "model_name",
+     "bbox/face_yolov8m.pt"
+    ],
+    [
+     "device_mode",
+     "AUTO"
+    ]
+   ],
+   "text": [
+    "comfyui-impact-subpack",
+    "UltralyticsDetectorProvider",
+    "BBOX_DETECTOR",
+    "SEGM_DETECTOR",
+    "model_name",
+    "bbox/face_yolov8m.pt",
+    "device_mode",
+    "AUTO"
+   ]
+  },
+  {
+   "step": "control",
+   "prompt_id": "adb70ac4-d72e-4566-a18c-c24397d68b4b",
+   "status": "success",
+   "picture": "head-control-after-the-page.png"
+  },
+  {
+   "step": "requests of the page to other hosts, which the browser was started to block",
+   "asked": [
+    "api.comfy.org",
+    "cloud.comfy.org",
+    "huggingface.co",
+    "o4507954455314432.ingest.us.sentry.io"
+   ],
+   "answered": []
+  }
+ ],
+ "requests_by_host": {
+  "127.0.0.1:18202": 2928,
+  "cloud.comfy.org": 14,
+  "api.comfy.org": 9,
+  "huggingface.co": 6,
+  "o4507954455314432.ingest.us.sentry.io": 3
+ }
+}

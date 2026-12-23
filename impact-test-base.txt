@@ -1,0 +1,5 @@
+== Impact Pack 97a17a23, tests/test_e2e_sam_tutorials.py -k detector-png, with the Subpack: base b4bf952
+tests/test_e2e_sam_tutorials.py::test_original_sam_tutorial[detector-png-positional] PASSED                                                                                                                                                     
+tests/test_e2e_sam_tutorials.py::test_original_sam_tutorial[detector-png-named] PASSED                                                                                                                                                          
+2 passed, 2 deselected in 29.27s
+hosts that answered the page: ['127.0.0.1']

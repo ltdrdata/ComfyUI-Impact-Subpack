@@ -1,0 +1,130 @@
+{
+ "id": "05aa8ef0-4fa3-4d1a-939e-6c3a6a7ccfdf",
+ "revision": 0,
+ "last_node_id": 2,
+ "last_link_id": 0,
+ "nodes": [
+  {
+   "id": 1,
+   "type": "UltralyticsDetectorProvider",
+   "pos": [
+    0,
+    0
+   ],
+   "size": [
+    330,
+    78
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "showAdvanced": null,
+   "properties": {
+    "Node name for S&R": "UltralyticsDetectorProvider"
+   },
+   "inputs": [],
+   "outputs": [
+    {
+     "color_off": null,
+     "color_on": null,
+     "dir": null,
+     "label": null,
+     "locked": null,
+     "name": "BBOX_DETECTOR",
+     "nameLocked": null,
+     "removable": null,
+     "shape": null,
+     "type": "BBOX_DETECTOR",
+     "pos": null,
+     "slot_index": null,
+     "links": null
+    },
+    {
+     "color_off": null,
+     "color_on": null,
+     "dir": null,
+     "label": null,
+     "locked": null,
+     "name": "SEGM_DETECTOR",
+     "nameLocked": null,
+     "removable": null,
+     "shape": null,
+     "type": "SEGM_DETECTOR",
+     "pos": null,
+     "slot_index": null,
+     "links": null
+    }
+   ],
+   "widgets_values": [
+    "bbox/face_yolov8m.pt"
+   ],
+   "widgets_values_named": {
+    "model_name": "bbox/face_yolov8m.pt"
+   }
+  },
+  {
+   "id": 2,
+   "type": "EmptyLatentImage",
+   "pos": [
+    0,
+    108
+   ],
+   "size": [
+    330,
+    106
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "showAdvanced": null,
+   "properties": {
+    "Node name for S&R": "EmptyLatentImage"
+   },
+   "inputs": [],
+   "outputs": [
+    {
+     "color_off": null,
+     "color_on": null,
+     "dir": null,
+     "label": null,
+     "locked": null,
+     "name": "LATENT",
+     "nameLocked": null,
+     "removable": null,
+     "shape": null,
+     "type": "LATENT",
+     "pos": null,
+     "slot_index": null,
+     "links": null
+    }
+   ],
+   "widgets_values": [
+    1024,
+    1024,
+    1
+   ],
+   "widgets_values_named": {
+    "width": 1024,
+    "height": 1024,
+    "batch_size": 1
+   }
+  }
+ ],
+ "links": [],
+ "floatingLinks": null,
+ "groups": [],
+ "definitions": null,
+ "config": {},
+ "extra": {
+  "ds": {
+   "scale": 0.9,
+   "offset": [
+    416,
+    110
+   ]
+  },
+  "reroutes": null,
+  "frontendVersion": "1.61.17"
+ },
+ "version": 0.4
+}

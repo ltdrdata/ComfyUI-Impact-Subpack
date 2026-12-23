@@ -1,0 +1,59 @@
+python 3.12.3 torch 2.10.0+cu128 ultralytics 8.4.21 CUDA GPU visible: True
+== base b4bf952, with the new test file
+$ pytest tests
+E       TypeError: UltralyticsDetectorProvider.doit() got an unexpected keyword argument 'device_mode'
+E       KeyError: 'optional'
+FAILED tests/test_detector_device_mode.py::test_cpu_detects_on_the_cpu[bbox model] - TypeError: UltralyticsDetectorProvider.doit() got an unexpected keyword argument 'device_mode'
+FAILED tests/test_detector_device_mode.py::test_cpu_detects_on_the_cpu[segm model, BBOX_DETECTOR] - TypeError: UltralyticsDetectorProvider.doit() got an unexpected keyword argument 'device_mode'
+FAILED tests/test_detector_device_mode.py::test_cpu_detects_on_the_cpu[segm model, SEGM_DETECTOR] - TypeError: UltralyticsDetectorProvider.doit() got an unexpected keyword argument 'device_mode'
+FAILED tests/test_detector_device_mode.py::test_auto_detects_on_the_first_gpu_that_pytorch_sees_and_on_the_cpu_without_one[bbox model] - TypeError: UltralyticsDetectorProvider.doit() got an unexpected keyword argument 'device_mode'
+FAILED tests/test_detector_device_mode.py::test_auto_detects_on_the_first_gpu_that_pytorch_sees_and_on_the_cpu_without_one[segm model, BBOX_DETECTOR] - TypeError: UltralyticsDetectorProvider.doit() got an unexpected keyword argument 'device_mode'
+FAILED tests/test_detector_device_mode.py::test_auto_detects_on_the_first_gpu_that_pytorch_sees_and_on_the_cpu_without_one[segm model, SEGM_DETECTOR] - TypeError: UltralyticsDetectorProvider.doit() got an unexpected keyword argument 'device_mode'
+FAILED tests/test_detector_device_mode.py::test_a_cpu_detection_leaves_the_gpu_visible_to_the_process - TypeError: UltralyticsDetectorProvider.doit() got an unexpected keyword argument 'device_mode'
+FAILED tests/test_detector_device_mode.py::test_device_mode_is_the_last_widget_and_not_required - KeyError: 'optional'
+8 failed, 3 passed in 4.98s
+== this change 35b69a5
+$ pytest tests
+11 passed in 6.35s
+== this change, with the GPU hidden from PyTorch
+$ pytest tests
+SKIPPED [3] tests/test_detector_device_mode.py:65: PyTorch sees no GPU, so AUTO detects on the CPU too
+8 passed, 3 skipped in 4.99s
+== this change, pytest without an argument
+$ pytest 
+E   ModuleNotFoundError: No module named 'folder_paths'
+ERROR tests/test_detector_device_mode.py::test_cpu_detects_on_the_cpu[bbox model] - _pytest.nodes.Collector.CollectError: ImportError while importing test module './head/__init__.py'.
+ERROR tests/test_detector_device_mode.py::test_cpu_detects_on_the_cpu[segm model, BBOX_DETECTOR] - _pytest.nodes.Collector.CollectError: ImportError while importing test module './head/__init__.py'.
+ERROR tests/test_detector_device_mode.py::test_cpu_detects_on_the_cpu[segm model, SEGM_DETECTOR] - _pytest.nodes.Collector.CollectError: ImportError while importing test module './head/__init__.py'.
+ERROR tests/test_detector_device_mode.py::test_auto_detects_on_the_first_gpu_that_pytorch_sees_and_on_the_cpu_without_one[bbox model] - _pytest.nodes.Collector.CollectError: ImportError while importing test module './head/__init__.py'.
+ERROR tests/test_detector_device_mode.py::test_auto_detects_on_the_first_gpu_that_pytorch_sees_and_on_the_cpu_without_one[segm model, BBOX_DETECTOR] - _pytest.nodes.Collector.CollectError: ImportError while importing test module './head/__init__.py'.
+ERROR tests/test_detector_device_mode.py::test_auto_detects_on_the_first_gpu_that_pytorch_sees_and_on_the_cpu_without_one[segm model, SEGM_DETECTOR] - _pytest.nodes.Collector.CollectError: ImportError while importing test module './head/__init__.py'.
+ERROR tests/test_detector_device_mode.py::test_a_prompt_without_device_mode_detects_as_auto[bbox model] - _pytest.nodes.Collector.CollectError: ImportError while importing test module './head/__init__.py'.
+ERROR tests/test_detector_device_mode.py::test_a_prompt_without_device_mode_detects_as_auto[segm model, BBOX_DETECTOR] - _pytest.nodes.Collector.CollectError: ImportError while importing test module './head/__init__.py'.
+ERROR tests/test_detector_device_mode.py::test_a_prompt_without_device_mode_detects_as_auto[segm model, SEGM_DETECTOR] - _pytest.nodes.Collector.CollectError: ImportError while importing test module './head/__init__.py'.
+ERROR tests/test_detector_device_mode.py::test_a_cpu_detection_leaves_the_gpu_visible_to_the_process - _pytest.nodes.Collector.CollectError: ImportError while importing test module './head/__init__.py'.
+ERROR tests/test_detector_device_mode.py::test_device_mode_is_the_last_widget_and_not_required - _pytest.nodes.Collector.CollectError: ImportError while importing test module './head/__init__.py'.
+11 errors in 2.40s
+== fault 1: the string "cpu" instead of torch.device("cpu")
+$ pytest tests
+E           AssertionError: Invalid device id
+E       AssertionError: assert '' == None
+FAILED tests/test_detector_device_mode.py::test_auto_detects_on_the_first_gpu_that_pytorch_sees_and_on_the_cpu_without_one[bbox model] - AssertionError: Invalid device id
+FAILED tests/test_detector_device_mode.py::test_auto_detects_on_the_first_gpu_that_pytorch_sees_and_on_the_cpu_without_one[segm model, BBOX_DETECTOR] - AssertionError: Invalid device id
+FAILED tests/test_detector_device_mode.py::test_auto_detects_on_the_first_gpu_that_pytorch_sees_and_on_the_cpu_without_one[segm model, SEGM_DETECTOR] - AssertionError: Invalid device id
+FAILED tests/test_detector_device_mode.py::test_a_prompt_without_device_mode_detects_as_auto[bbox model] - AssertionError: Invalid device id
+FAILED tests/test_detector_device_mode.py::test_a_prompt_without_device_mode_detects_as_auto[segm model, BBOX_DETECTOR] - AssertionError: Invalid device id
+FAILED tests/test_detector_device_mode.py::test_a_prompt_without_device_mode_detects_as_auto[segm model, SEGM_DETECTOR] - AssertionError: Invalid device id
+FAILED tests/test_detector_device_mode.py::test_a_cpu_detection_leaves_the_gpu_visible_to_the_process - AssertionError: assert '' == None
+7 failed, 4 passed in 4.81s
+== fault 2: SEGM_DETECTOR does not get the device
+$ pytest tests
+E       AssertionError: assert {'detect': {'...': {'cuda:0'}} == {'detect': {'...ned': {'cpu'}}
+FAILED tests/test_detector_device_mode.py::test_cpu_detects_on_the_cpu[segm model, SEGM_DETECTOR] - AssertionError: assert {'detect': {'...': {'cuda:0'}} == {'detect': {'...ned': {'cpu'}}
+1 failed, 10 passed in 6.63s
+== fault 3: the combined detection of BBOX_DETECTOR does not use the device
+$ pytest tests
+E       AssertionError: assert {'detect': {'...': {'cuda:0'}} == {'detect': {'...ned': {'cpu'}}
+FAILED tests/test_detector_device_mode.py::test_cpu_detects_on_the_cpu[bbox model] - AssertionError: assert {'detect': {'...': {'cuda:0'}} == {'detect': {'...ned': {'cpu'}}
+FAILED tests/test_detector_device_mode.py::test_cpu_detects_on_the_cpu[segm model, BBOX_DETECTOR] - AssertionError: assert {'detect': {'...': {'cuda:0'}} == {'detect': {'...ned': {'cpu'}}
+2 failed, 9 passed in 5.66s
